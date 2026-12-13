@@ -25,7 +25,7 @@ form.addEventListener("submit", async (e) => {
     try {
 
         const response = await fetch(
-            "https://portfolio-xhve.onrender.com/contact",
+            "https://portfolio-xhve.onrender.com",
             {
                 method: "POST",
 
